@@ -1,0 +1,47 @@
+# --- Python build/cache ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+*.so
+.dist/
+build/
+dist/
+
+# Virtual envs
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Jupyter & data
+.ipynb_checkpoints/
+*.sqlite
+*.db
+.DS_Store
+
+# Matplotlib cache
+~/.cache/matplotlib
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# VSCode (if someone opens it there)
+.vscode/
+
+# Project outputs (keep folder, ignore contents)
+outputs/*
+!outputs/.gitkeep
+
+# Logs & temp
+*.log
+*.tmp
+tmp/
